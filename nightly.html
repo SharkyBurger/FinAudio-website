@@ -72,7 +72,7 @@
       <div class="hero-badge-wrap">
         <div class="hero-badge" style="background: rgba(92, 200, 255, 0.12); border-color: rgba(92, 200, 255, 0.35); color: #5cc8ff;">
           <span class="pulse-dot" style="background: #5cc8ff; box-shadow: 0 0 10px #5cc8ff;"></span>
-          <span>Experimental Channel • v0.5.4-nightly (Nov 30, 2026)</span>
+          <span>Experimental Channel • v0.6.0-nightly (Dec 5, 2026)</span>
         </div>
       </div>
 
@@ -83,7 +83,7 @@
 
       <p class="hero-subtitle">
         Bleeding-edge test builds built directly from active development. 
-        Test real PC Google/YouTube account sync, full multi-page Liked Music loading, upgraded lyrics popup sync &amp; Japanese romaji, resilient ~3–5 MB audio downloads, and faster cached search.
+        Test the new Discover page, personalized YouTube Music-style home feed, Spotify-style playlist sorting, the redesigned desktop YouTube playlist page, and reliable full-playlist syncing.
       </p>
 
       <div class="hero-cta">
@@ -109,21 +109,38 @@
         <div class="nightly-callout-icon">🚀</div>
         <div class="nightly-callout-body">
           <h4 style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-            <span>Build Highlights — November 30, 2026 (v0.5.4-nightly)</span>
+            <span>Patch Notes — December 5, 2026 (v0.6.0-nightly)</span>
             <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: rgba(92, 200, 255, 0.2); color: #5cc8ff; font-weight: normal;">Latest Update</span>
           </h4>
           <p style="margin-bottom: 8px;">
-            <strong>Real PC Google &amp; YouTube Login + Full Library Sync:</strong> Official WebView2 sign-in with verified <code>account_menu</code> authentication and full InnerTube continuation pagination — loading all Liked Music and playlists beyond 100 tracks with accurate song counts.
+            <strong>New — Discover page:</strong> A new tab right below Home (desktop sidebar and mobile nav) with New albums &amp; singles (your subscribed artists first), ranked Trending charts, Top music videos, and clickable Moods &amp; genres.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Lyrics Popup Sync, Expanded Providers &amp; Clean Romaji:</strong> Switching lyrics providers updates the floating popup immediately, adds BetterLyrics, Musixmatch, QQ Music, YouTube Music, Lyrics.ovh, and Genius, and fixes Japanese romaji spacing &amp; CJK interference.
+            <strong>New — Personalized home feed:</strong> A YouTube Music-style feed with shelves from creators you subscribe to that keeps loading as you scroll. Fixed empty New Releases and "Unknown Artist" entries.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Resilient ~3–5 MB Downloads &amp; Faster Cached Search:</strong> 4-stage InnerTube/MP4-to-AAC download pipeline eliminates VEVO HTTP 403 failures and video bloat, alongside pre-warmed InnerTube search caching and stale-request cancellation.
+            <strong>New — Spotify-style sorting:</strong> Sort your library by Recents, Recently Added, A–Z, Z–A, Most Songs, or Source, and filter by All / FinAudio / YouTube / Imported. Sort tracks by title, artist, date added, or duration (click the column headers on desktop). Your choice is remembered per playlist and follows your theme colors on desktop and mobile.
+          </p>
+          <p style="margin-bottom: 8px;">
+            <strong>Improved — Desktop library &amp; YouTube playlists:</strong> The sidebar now lists every playlist together (FinAudio, Spotify/CSV imports, YouTube). YouTube playlists open inside the app with a proper desktop layout — cover, play, shuffle, save, and a sortable song table.
+          </p>
+          <p style="margin-bottom: 8px;">
+            <strong>Fixed — Playlist syncing:</strong> Save to Library now saves every song (no more 715 vs 708 mismatches), avoids duplicates, keeps your original date added, and saved YouTube playlists get a "Sync with YouTube" action.
+          </p>
+          <p style="margin-bottom: 8px;">
+            <strong>Fixed — Windows crash:</strong> The app no longer crashes on the home page, including when maximizing the window.
           </p>
           <p style="margin-bottom: 0;">
-            <strong>Synchronized Stable &amp; Nightly Releases:</strong> Updated Windows Installer/Portable and <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> Android APKs across both channels.
+            <strong>Builds:</strong> Updated Windows Installer/Portable and <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> Android APKs, released to both Nightly and Stable.
           </p>
+          <details style="margin-top: 14px;">
+            <summary style="cursor: pointer; color: #5cc8ff; font-weight: 600;">Earlier patch notes — November 30, 2026 (v0.5.4-nightly)</summary>
+            <ul style="margin: 10px 0 0 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-secondary);">
+              <li>Real PC Google &amp; YouTube login with full library sync — all Liked Music and playlists beyond 100 tracks with accurate song counts.</li>
+              <li>Lyrics popup updates immediately when switching providers; added BetterLyrics, Musixmatch, QQ Music, YouTube Music, Lyrics.ovh, and Genius; cleaner Japanese romaji.</li>
+              <li>Resilient ~3–5 MB audio downloads and faster cached search.</li>
+            </ul>
+          </details>
         </div>
       </div>
 
@@ -278,9 +295,9 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Direct Downloads</span>
-        <h2 class="section-title">Get Nightly v0.5.4</h2>
+        <h2 class="section-title">Get Nightly v0.6.0</h2>
         <p class="section-desc">
-          Directly download the newest pre-release test builds below (Updated November 30, 2026).
+          Directly download the newest pre-release test builds below (Updated December 5, 2026).
         </p>
       </div>
 
@@ -296,7 +313,7 @@
               </div>
               <div class="platform-info">
                 <h3>Windows (Nightly)</h3>
-                <span>Windows 10 / 11 (64-bit) • Build Nov 30, 2026</span>
+                <span>Windows 10 / 11 (64-bit) • Build Dec 5, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">
@@ -318,7 +335,7 @@
               <span>✓ Architecture: x64 Intel / AMD</span>
               <span>✓ Real Google/YouTube Sign-In &amp; Full Library Sync</span>
               <span>✓ ~3–5 MB Resilient Pure Audio Downloads</span>
-              <span>✓ Channel: Nightly Testing (Build Nov 30, 2026)</span>
+              <span>✓ Channel: Nightly Testing (Build Dec 5, 2026)</span>
             </div>
           </div>
         </div>
@@ -334,7 +351,7 @@
               </div>
               <div class="platform-info">
                 <h3>Android (Nightly)</h3>
-                <span>Android 8.0+ (Oreo & above) • Build Nov 30, 2026</span>
+                <span>Android 8.0+ (Oreo & above) • Build Dec 5, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">
