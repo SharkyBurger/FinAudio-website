@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Confirmation — FinAudio Cloud Sync</title>
+  <meta name="description" content="FinAudio Cloud Sync account email verification.">
+  <meta name="theme-color" content="#2f7de1">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme-blue.css">
+  <style>
+    .confirm-main {
+      min-height: calc(100vh - 180px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 20px 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .confirm-card {
+      width: 100%;
+      max-width: 540px;
+      background: rgba(15, 25, 42, 0.86);
+      border: 1px solid var(--border-subtle, rgba(79, 163, 255, 0.22));
+      border-radius: 20px;
+      padding: 36px 32px;
+      text-align: center;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+    }
+
+    .status-badge.success {
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #4ade80;
+    }
+
+    .status-badge.error {
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #f87171;
+    }
+
+    .status-badge.info {
+      background: rgba(79, 163, 255, 0.16);
+      border: 1px solid rgba(79, 163, 255, 0.45);
+      color: #7cc0ff;
+    }
+
+    .status-icon-circle {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .status-icon-circle.success {
+      background: rgba(34, 197, 94, 0.15);
+      border: 2px solid rgba(34, 197, 94, 0.45);
+      color: #4ade80;
+    }
+
+    .status-icon-circle.error {
+      background: rgba(239, 68, 68, 0.15);
+      border: 2px solid rgba(239, 68, 68, 0.45);
+      color: #f87171;
+    }
+
+    .status-icon-circle.info {
+      background: rgba(79, 163, 255, 0.15);
+      border: 2px solid rgba(79, 163, 255, 0.45);
+      color: #7cc0ff;
+    }
+
+    .confirm-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text-primary, #f4f8ff);
+    }
+
+    .confirm-desc {
+      color: var(--text-secondary, #a8b8d0);
+      font-size: 1rem;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .confirm-detail-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-secondary, #a8b8d0);
+      text-align: left;
+      line-height: 1.55;
+      margin-bottom: 24px;
+    }
+
+    .confirm-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .confirm-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2f7de1, #1e5cb3);
+      box-shadow: 0 8px 24px rgba(47, 125, 225, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .confirm-btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(47, 125, 225, 0.48);
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-glow">
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+    <div class="orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand" style="text-decoration: none;">
+        <img src="assets/icon.png" alt="FinAudio Icon" class="brand-icon">
+        <span class="brand-gradient">FinAudio</span>
+        <span class="nav-tag">Cloud Sync</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="confirm-main">
+    <div class="confirm-card" id="confirm-card">
+      <div class="status-icon-circle info" id="status-icon">...</div>
+      <div class="status-badge info" id="status-badge">Checking Link</div>
+      <h1 class="confirm-title" id="status-title">Verifying your email...</h1>
+      <p class="confirm-desc" id="status-desc">
+        Please wait a moment while we check your confirmation status.
+      </p>
+      <div class="confirm-detail-box" id="status-detail" style="display: none;"></div>
+      <div class="confirm-actions">
+        <a href="index.html" class="confirm-btn-primary">Return to FinAudio.site</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>
+          © 2024–2026 FinAudio. Created with <span class="heart">❤</span> by <strong>SharkyBurger</strong>.
+        </div>
+        <div>
+          FinAudio Cloud Sync • Account Verification
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const hashRaw = window.location.hash ? window.location.hash.substring(1) : '';
+      const searchRaw = window.location.search ? window.location.search.substring(1) : '';
+      const hashParams = new URLSearchParams(hashRaw);
+      const queryParams = new URLSearchParams(searchRaw);
+
+      function getParam(key) {
+        return hashParams.get(key) || queryParams.get(key) || '';
+      }
+
+      const error = getParam('error');
+      const errorCode = getParam('error_code');
+      const errorDesc = getParam('error_description');
+      const accessToken = getParam('access_token');
+      const code = getParam('code');
+      const tokenHash = getParam('token_hash');
+      const type = getParam('type');
+
+      const iconEl = document.getElementById('status-icon');
+      const badgeEl = document.getElementById('status-badge');
+      const titleEl = document.getElementById('status-title');
+      const descEl = document.getElementById('status-desc');
+      const detailEl = document.getElementById('status-detail');
+
+      function setVisualState(kind, iconText, badgeText, titleText, descText, detailHtml) {
+        iconEl.className = 'status-icon-circle ' + kind;
+        iconEl.textContent = iconText;
+        badgeEl.className = 'status-badge ' + kind;
+        badgeEl.textContent = badgeText;
+        titleEl.textContent = titleText;
+        descEl.textContent = descText;
+        if (detailHtml) {
+          detailEl.style.display = 'block';
+          detailEl.innerHTML = detailHtml;
+        } else {
+          detailEl.style.display = 'none';
+        }
+      }
+
+      if (error || errorCode) {
+        const readableDesc = errorDesc
+          ? errorDesc.replace(/\+/g, ' ')
+          : 'This confirmation link is invalid or has already expired.';
+        const isExpired = errorCode === 'otp_expired' || /expired/i.test(readableDesc);
+        setVisualState(
+          'error',
+          '!',
+          isExpired ? 'Link Expired' : 'Invalid Link',
+          isExpired ? 'Confirmation Link Expired' : 'Confirmation Failed',
+          'We could not confirm your email address with this link.',
+          '<strong>Reason:</strong> ' + readableDesc.replace(/</g, '&lt;').replace(/>/g, '&gt;') +
+            '<br><br>Open <strong>FinAudio → Cloud Sync</strong>, enter your email and click <strong>Resend Confirmation Email</strong> to receive a fresh link.'
+        );
+      } else if (accessToken || code || tokenHash) {
+        if (type === 'recovery') {
+          setVisualState(
+            'success',
+            '✓',
+            'Recovery Verified',
+            'Password Reset Link Verified',
+            'Your recovery link is valid. Return to FinAudio to finish updating your account access.',
+            '<strong>Next step:</strong> Open FinAudio and sign in to your Cloud Sync account.'
+          );
+        } else {
+          setVisualState(
+            'success',
+            '✓',
+            'Email Confirmed',
+            'Your FinAudio Email Is Confirmed!',
+            'Your email address has been verified successfully. You can now close this tab and sign in inside the FinAudio app.',
+            '<strong>Next step:</strong> Switch back to <strong>FinAudio → Cloud Sync</strong> and sign in with your email and password.'
+          );
+        }
+      } else {
+        setVisualState(
+          'info',
+          'ℹ',
+          'Verification Required',
+          'Open Your Confirmation Email',
+          'No verification token was included in this URL. Please open the confirmation button directly from your FinAudio verification email.',
+          'If your previous link expired or failed, open <strong>FinAudio → Cloud Sync</strong> and tap <strong>Resend Confirmation Email</strong>.'
+        );
+      }
+
+      if (window.history && typeof window.history.replaceState === 'function' && (hashRaw || searchRaw)) {
+        window.history.replaceState({}, document.title, window.location.pathname);
+      }
+    })();
+  </script>
+</body>
+</html>
