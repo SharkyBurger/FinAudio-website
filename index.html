@@ -505,7 +505,7 @@
       <div class="section-header">
         <span class="section-tag">Patch Notes</span>
         <h2 class="section-title">What's New in v0.6.0</h2>
-        <p class="section-desc">Released December 5, 2026 — Windows and Android.</p>
+        <p class="section-desc">Updated December 8, 2026 — Windows and Android.</p>
       </div>
 
       <div class="nightly-callout" style="margin-bottom: 16px;">
@@ -523,6 +523,11 @@
         <div class="nightly-callout-icon">🔧</div>
         <div class="nightly-callout-body">
           <h4>Improved &amp; Fixed</h4>
+          <p style="margin-bottom: 8px;"><strong>Huawei &amp; Android playback stability:</strong> Fixed playback crashes on Huawei / Honor / HarmonyOS devices by switching Android audio output to AudioTrack, disabling dual-player conflicts, hardening NewPipe extraction, and making system media notifications safer.</p>
+          <p style="margin-bottom: 8px;"><strong>No more mid-song cutoffs:</strong> Rewrote local audio proxying with continuous chunk stitching, mid-stream token auto-refresh, and automatic cutoff recovery so songs no longer stop midway and skip to the next track.</p>
+          <p style="margin-bottom: 8px;"><strong>Reliable offline downloads:</strong> Fixed YouTube signature corruption on ranged downloads, expanded the multi-client download fallback cascade, added mid-download resume, and added automatic writable storage fallback on Android.</p>
+          <p style="margin-bottom: 8px;"><strong>Lower RAM usage &amp; Windows single-instance:</strong> Bounded image/audio caches, lazy-mounted tabs, and enforced a single FinAudio Windows instance that restores and focuses the running window when launched again.</p>
+          <p style="margin-bottom: 8px;"><strong>Cloud Sync email confirmation:</strong> Replaced <code>localhost:3000</code> redirects with <code>finaudio.site/confirm.html</code>, added verified/unverified indicators, and resend-confirmation controls.</p>
           <p style="margin-bottom: 8px;"><strong>YouTube playlists on desktop:</strong> Playlists now open inside the app with a proper desktop layout — cover, play, shuffle, save, and a sortable song table. The mobile layout follows your theme too.</p>
           <p style="margin-bottom: 8px;"><strong>Playlist syncing:</strong> Save to Library now saves every song (no more 715 vs 708 mismatches), avoids duplicates, keeps your original date added, and saved YouTube playlists get a "Sync with YouTube" action.</p>
           <p style="margin-bottom: 8px;"><strong>Home feed:</strong> New Releases and "Unknown Artist" entries are fixed, and the feed no longer ends.</p>
