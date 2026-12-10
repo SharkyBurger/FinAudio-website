@@ -505,13 +505,16 @@
       <div class="section-header">
         <span class="section-tag">Patch Notes</span>
         <h2 class="section-title">What's New in v0.6.0</h2>
-        <p class="section-desc">Updated December 8, 2026 — Windows and Android.</p>
+        <p class="section-desc">Updated December 11, 2026 — Windows and Android.</p>
       </div>
 
       <div class="nightly-callout" style="margin-bottom: 16px;">
         <div class="nightly-callout-icon">✨</div>
         <div class="nightly-callout-body">
           <h4>New</h4>
+          <p style="margin-bottom: 8px;"><strong>Spotify-style desktop lyrics:</strong> Clicking Lyrics on PC opens a full desktop-adapted lyrics view (plus a side-by-side split view in fullscreen Now Playing) instead of the mobile layout.</p>
+          <p style="margin-bottom: 8px;"><strong>Spicy Lyrics &amp; similar-songs search queue:</strong> Added the Spicetify-inspired Spicy Lyrics glowing white fade-in style, and playing a track from search now queues similar songs and same-genre tracks like Spotify and YouTube Music.</p>
+          <p style="margin-bottom: 8px;"><strong>Persistent mobile mini-player:</strong> Redesigned the mobile mini-player bar with a cleaner modern look and kept it accessible across playlists, artists, and albums (hiding only where unnecessary).</p>
           <p style="margin-bottom: 8px;"><strong>Discover page:</strong> A new tab right below Home with New albums &amp; singles (your subscribed artists first), ranked Trending charts, Top music videos, and clickable Moods &amp; genres.</p>
           <p style="margin-bottom: 8px;"><strong>Personalized home feed:</strong> A YouTube Music-style feed with shelves from creators you subscribe to that keeps loading as you scroll.</p>
           <p style="margin-bottom: 8px;"><strong>Spotify-style sorting:</strong> Sort your library by Recents, Recently Added, A–Z, Z–A, Most Songs, or Source, and filter by All / FinAudio / YouTube / Imported. Sort tracks by title, artist, date added, or duration — remembered per playlist and matching your theme colors on desktop and mobile.</p>
@@ -523,6 +526,9 @@
         <div class="nightly-callout-icon">🔧</div>
         <div class="nightly-callout-body">
           <h4>Improved &amp; Fixed</h4>
+          <p style="margin-bottom: 8px;"><strong>Lyrics animations, sync &amp; performance:</strong> Fixed lyrics animation styles working across all modes, restored smooth switching transitions between lines, improved vocal sync with songs, and optimized animations to run smoothly without lag.</p>
+          <p style="margin-bottom: 8px;"><strong>Playlist auto-advance &amp; crossfade:</strong> Fixed playlists stopping instead of advancing to the next song, and fixed crossfade so it triggers naturally as tracks finish instead of only when manually skipping.</p>
+          <p style="margin-bottom: 8px;"><strong>YouTube Liked Music songs filter:</strong> Filtered YouTube <em>Liked Music</em> to songs only so non-music videos are excluded.</p>
           <p style="margin-bottom: 8px;"><strong>Mobile YouTube Liked Music:</strong> Surfaced YouTube <em>Liked Music</em> and your YouTube playlists directly on the mobile Library Hub, added in-app YouTube Music sign-in with automatic session cookie capture, and added OAuth <em>Liked Music</em> (<code>LM</code> / <code>myRating=like</code>) fallback.</p>
           <p style="margin-bottom: 8px;"><strong>Huawei &amp; Android playback stability:</strong> Fixed playback crashes on Huawei / Honor / HarmonyOS devices by switching Android audio output to AudioTrack, disabling dual-player conflicts, hardening NewPipe extraction, and making system media notifications safer.</p>
           <p style="margin-bottom: 8px;"><strong>No more mid-song cutoffs:</strong> Rewrote local audio proxying with continuous chunk stitching, mid-stream token auto-refresh, and automatic cutoff recovery so songs no longer stop midway and skip to the next track.</p>

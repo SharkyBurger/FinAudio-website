@@ -72,7 +72,7 @@
       <div class="hero-badge-wrap">
         <div class="hero-badge" style="background: rgba(92, 200, 255, 0.12); border-color: rgba(92, 200, 255, 0.35); color: #5cc8ff;">
           <span class="pulse-dot" style="background: #5cc8ff; box-shadow: 0 0 10px #5cc8ff;"></span>
-          <span>Experimental Channel • v0.6.0-nightly (Dec 8, 2026)</span>
+          <span>Experimental Channel • v0.6.0-nightly (Dec 11, 2026)</span>
         </div>
       </div>
 
@@ -109,31 +109,41 @@
         <div class="nightly-callout-icon">🚀</div>
         <div class="nightly-callout-body">
           <h4 style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-            <span>Patch Notes — December 8, 2026 (v0.6.0-nightly)</span>
+            <span>Patch Notes — December 11, 2026 (v0.6.0-nightly)</span>
             <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: rgba(92, 200, 255, 0.2); color: #5cc8ff; font-weight: normal;">Latest Update</span>
           </h4>
           <p style="margin-bottom: 8px;">
-            <strong>Fixed — Mobile YouTube Liked Music:</strong> Surfaced YouTube <em>Liked Music</em> and your YouTube playlists directly on the mobile Library Hub, added in-app YouTube Music WebView sign-in with automatic cookie capture, and added OAuth <em>Liked Music</em> (<code>LM</code> / <code>myRating=like</code>) fallback.
+            <strong>New — Spotify-style Desktop Lyrics:</strong> Clicking Lyrics on PC opens a full desktop-adapted lyrics view (keeping the sidebar and player bar, plus side-by-side split view in fullscreen Now Playing) instead of the mobile layout.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Fixed — Huawei &amp; Android playback crashes:</strong> Switched Android audio output to <code>audiotrack</code>, disabled dual-player audio conflicts on Huawei/Honor/HarmonyOS devices, hardened native NewPipe extraction, and safe-guarded system MediaSession notifications.
+            <strong>New — Spicy Lyrics &amp; Similar-Songs Search Queue:</strong> Added the Spicetify-inspired Spicy Lyrics glowing white fade-in animation style, and playing a song from search now builds a similar-songs / same-genre radio queue like Spotify and YouTube Music instead of queuing the rest of the search results.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Fixed — Mid-song audio cutoffs:</strong> Rewrote local audio proxying with continuous chunk stitching, mid-stream token auto-refresh, and automatic cutoff recovery so tracks finish playing smoothly without skipping halfway.
+            <strong>New — Persistent Modern Mobile Mini-Player:</strong> Redesigned the mobile mini-player bar and kept it pinned across playlists, artists, albums, and sub-pages (hiding only where unnecessary like fullscreen Now Playing and settings).
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Fixed — Cross-user downloads:</strong> Preserved YouTube signature encoding on ranged requests, expanded the multi-client download cascade, added resumable direct downloads, and added automatic writable storage fallback on Android.
+            <strong>Fixed — Lyrics Animations, Sync &amp; Smoothness:</strong> Fixed lyrics animation styles working across all modes, restored smooth switching transitions between lines, improved song vocal sync, and optimized animations for lag-free playback.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Improved — Lower RAM usage &amp; Windows single-instance:</strong> Bounded image/audio caches, lazy-loaded tabs, and enforced a single FinAudio Windows instance that restores and focuses the running window on relaunch.
+            <strong>Fixed — Playlist Auto-Advance &amp; Crossfade:</strong> Fixed playlists stalling instead of playing the next track and fixed crossfade triggering naturally at the end of songs instead of only on manual skips.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>Fixed — Cloud Sync email confirmation:</strong> Replaced <code>localhost:3000</code> confirmation redirects with <code>finaudio.site/confirm.html</code>, verified/unverified badges, and resend controls.
+            <strong>Fixed — YouTube Liked Music Songs Filter:</strong> Filtered YouTube <em>Liked Music</em> to songs only so non-music videos are excluded.
           </p>
           <p style="margin-bottom: 0;">
             <strong>Builds:</strong> Updated Windows Installer/Portable and <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> Android APKs, released to both Nightly and Stable.
           </p>
           <details style="margin-top: 14px;">
+            <summary style="cursor: pointer; color: #5cc8ff; font-weight: 600;">Earlier patch notes — December 8, 2026 (v0.6.0-nightly)</summary>
+            <ul style="margin: 10px 0 0 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-secondary);">
+              <li>Mobile YouTube Liked Music surfaced directly on the mobile Library Hub with in-app YouTube Music WebView sign-in and OAuth <code>LM</code> fallback.</li>
+              <li>Fixed Huawei/Honor/HarmonyOS playback crashes via <code>audiotrack</code> output, hardened extraction, and safer MediaSession notifications.</li>
+              <li>Fixed mid-song audio cutoffs with continuous chunk stitching, token auto-refresh, and automatic cutoff recovery.</li>
+              <li>Fixed cross-user downloads with ranged request signature encoding preservation, resumable direct downloads, and Android writable storage fallback.</li>
+              <li>Lowered RAM usage, enforced single-instance Windows relaunch focus, and fixed Cloud Sync email confirmation redirects.</li>
+            </ul>
+          </details>
+          <details style="margin-top: 10px;">
             <summary style="cursor: pointer; color: #5cc8ff; font-weight: 600;">Earlier patch notes — December 5, 2026 (v0.6.0-nightly)</summary>
             <ul style="margin: 10px 0 0 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-secondary);">
               <li>Discover page right below Home with New albums &amp; singles, ranked Trending charts, Top music videos, and clickable Moods &amp; genres.</li>
@@ -306,7 +316,7 @@
         <span class="section-tag">Direct Downloads</span>
         <h2 class="section-title">Get Nightly v0.6.0</h2>
         <p class="section-desc">
-          Directly download the newest pre-release test builds below (Updated December 8, 2026).
+          Directly download the newest pre-release test builds below (Updated December 11, 2026).
         </p>
       </div>
 
@@ -322,7 +332,7 @@
               </div>
               <div class="platform-info">
                 <h3>Windows (Nightly)</h3>
-                <span>Windows 10 / 11 (64-bit) • Build Dec 8, 2026</span>
+                <span>Windows 10 / 11 (64-bit) • Build Dec 11, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">
@@ -338,13 +348,13 @@
             </a>
             <a href="downloads/nightly/FinAudio-Nightly-Portable.zip" download="FinAudio-Nightly-Portable.zip" class="btn-download-sub">
               <span>Portable Version (.zip)</span>
-              <span style="font-size: 0.8rem; color: var(--text-muted);">~77.3 MB • No install</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">~77.4 MB • No install</span>
             </a>
             <div class="specs-list">
               <span>✓ Architecture: x64 Intel / AMD</span>
               <span>✓ Real Google/YouTube Sign-In &amp; Full Library Sync</span>
               <span>✓ ~3–5 MB Resilient Pure Audio Downloads</span>
-              <span>✓ Channel: Nightly Testing (Build Dec 8, 2026)</span>
+              <span>✓ Channel: Nightly Testing (Build Dec 11, 2026)</span>
             </div>
           </div>
         </div>
@@ -360,7 +370,7 @@
               </div>
               <div class="platform-info">
                 <h3>Android (Nightly)</h3>
-                <span>Android 8.0+ (Oreo & above) • Build Dec 8, 2026</span>
+                <span>Android 8.0+ (Oreo & above) • Build Dec 11, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">
@@ -371,15 +381,15 @@
           <div class="download-actions-wrap">
             <a href="downloads/nightly/FinAudio-Nightly-arm64-v8a.apk" download="FinAudio-Nightly-arm64-v8a.apk" class="btn-download-primary">
               <span>Download APK (arm64-v8a • Recommended)</span>
-              <span style="font-size: 0.8rem; opacity: 0.85;">~88.2 MB</span>
+              <span style="font-size: 0.8rem; opacity: 0.85;">~88.3 MB</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </a>
             <div class="download-sub-row">
               <a href="downloads/nightly/FinAudio-Nightly-armeabi-v7a.apk" download="FinAudio-Nightly-armeabi-v7a.apk" class="btn-download-sub" title="For older 32-bit Android phones">
-                <span>armeabi-v7a (~85.7 MB)</span>
+                <span>armeabi-v7a (~85.8 MB)</span>
               </a>
               <a href="downloads/nightly/FinAudio-Nightly-x86_64.apk" download="FinAudio-Nightly-x86_64.apk" class="btn-download-sub" title="For PC Emulators & ChromeOS">
-                <span>x86_64 (~90.5 MB)</span>
+                <span>x86_64 (~90.6 MB)</span>
               </a>
             </div>
             <div class="specs-list">
