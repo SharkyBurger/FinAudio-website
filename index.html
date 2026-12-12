@@ -505,13 +505,17 @@
       <div class="section-header">
         <span class="section-tag">Patch Notes</span>
         <h2 class="section-title">What's New in v0.6.0</h2>
-        <p class="section-desc">Updated December 11, 2026 — Windows and Android.</p>
+        <p class="section-desc">Updated December 12, 2026 — Windows and Android.</p>
       </div>
 
       <div class="nightly-callout" style="margin-bottom: 16px;">
         <div class="nightly-callout-icon">✨</div>
         <div class="nightly-callout-body">
           <h4>New</h4>
+          <p style="margin-bottom: 8px;"><strong>In-app update notifications &amp; downloads:</strong> Automatic update checks with a dismissible Stable banner, themed popup dialog (including opt-in Nightly alerts in Settings), and one-click in-app Windows/Android downloads &amp; installation.</p>
+          <p style="margin-bottom: 8px;"><strong>Spotify-style audio output switcher:</strong> Replaced the Now Playing speaker button with a live audio output picker to switch between headphones, Bluetooth devices, speakers, and other outputs.</p>
+          <p style="margin-bottom: 8px;"><strong>Real Wi-Fi / Mobile Data Saver &amp; codec display:</strong> Detects live Wi-Fi, Ethernet, and Mobile Data connections automatically and shows the active OPUS or AAC stream codec and bitrate.</p>
+          <p style="margin-bottom: 8px;"><strong>Modernized UI &amp; loading animations:</strong> Refreshed surfaces, smooth entrance animations, and modern skeleton loaders across Home, Discover, Library, and Search.</p>
           <p style="margin-bottom: 8px;"><strong>Spotify-style desktop lyrics:</strong> Clicking Lyrics on PC opens a full desktop-adapted lyrics view (plus a side-by-side split view in fullscreen Now Playing) instead of the mobile layout.</p>
           <p style="margin-bottom: 8px;"><strong>Spicy Lyrics &amp; similar-songs search queue:</strong> Added the Spicetify-inspired Spicy Lyrics glowing white fade-in style, and playing a track from search now queues similar songs and same-genre tracks like Spotify and YouTube Music.</p>
           <p style="margin-bottom: 8px;"><strong>Persistent mobile mini-player:</strong> Redesigned the mobile mini-player bar with a cleaner modern look and kept it accessible across playlists, artists, and albums (hiding only where unnecessary).</p>
@@ -526,6 +530,12 @@
         <div class="nightly-callout-icon">🔧</div>
         <div class="nightly-callout-body">
           <h4>Improved &amp; Fixed</h4>
+          <p style="margin-bottom: 8px;"><strong>Playback &amp; offline downloads restored:</strong> Switched primary stream extraction to the latest InnerTube client + NewPipeExtractor v0.27.1 with fresh session validation and client-matched headers so songs play and download reliably again.</p>
+          <p style="margin-bottom: 8px;"><strong>Track auto-advance fix:</strong> Fixed songs stalling at the end instead of advancing to the next track via just-in-time next-track preloading and an automatic end-of-track fallback.</p>
+          <p style="margin-bottom: 8px;"><strong>Accurate word-synced lyrics &amp; held notes:</strong> Added KuGou KRC, NetEase YRC, Musixmatch RichSync, and duration-matched BetterLyrics word timing so held vocals sync cleanly instead of rushing ahead.</p>
+          <p style="margin-bottom: 8px;"><strong>Discord RPC stability &amp; artist profile badge:</strong> Fixed rapid track-switching dropouts and replaced the question-mark small badge with the artist's real profile picture.</p>
+          <p style="margin-bottom: 8px;"><strong>Mobile YouTube Liked Music full pagination &amp; Shorts filter:</strong> Fixed mobile Liked Music stopping at ~15 tracks by sanitizing the client version and paginating all continuations while filtering out YouTube Shorts and non-music clips.</p>
+          <p style="margin-bottom: 8px;"><strong>Cleaner personalized home feed:</strong> Removed the legacy hardcoded "Similar To" fallback shelf in favor of the live endless feed.</p>
           <p style="margin-bottom: 8px;"><strong>Lyrics animations, sync &amp; performance:</strong> Fixed lyrics animation styles working across all modes, restored smooth switching transitions between lines, improved vocal sync with songs, and optimized animations to run smoothly without lag.</p>
           <p style="margin-bottom: 8px;"><strong>Playlist auto-advance &amp; crossfade:</strong> Fixed playlists stopping instead of advancing to the next song, and fixed crossfade so it triggers naturally as tracks finish instead of only when manually skipping.</p>
           <p style="margin-bottom: 8px;"><strong>YouTube Liked Music songs filter:</strong> Filtered YouTube <em>Liked Music</em> to songs only so non-music videos are excluded.</p>
