@@ -72,7 +72,7 @@
       <div class="hero-badge-wrap">
         <div class="hero-badge" style="background: rgba(92, 200, 255, 0.12); border-color: rgba(92, 200, 255, 0.35); color: #5cc8ff;">
           <span class="pulse-dot" style="background: #5cc8ff; box-shadow: 0 0 10px #5cc8ff;"></span>
-          <span>Experimental Channel • v0.6.1-nightly (Dec 12, 2026)</span>
+          <span>Experimental Channel • v0.6.2-nightly (Dec 15, 2026)</span>
         </div>
       </div>
 
@@ -109,30 +109,29 @@
         <div class="nightly-callout-icon">🚀</div>
         <div class="nightly-callout-body">
           <h4 style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-            <span>Patch Notes — December 12, 2026 (v0.6.1-nightly)</span>
+            <span>Patch Notes — December 15, 2026 (v0.6.2-nightly)</span>
             <span style="font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; background: rgba(92, 200, 255, 0.2); color: #5cc8ff; font-weight: normal;">Latest Update</span>
           </h4>
           <p style="margin-bottom: 8px;">
-            <strong>New — In-App Update Notifications &amp; Downloads:</strong> Added automatic update checks against <code>finaudio.site/version.json</code> with a dismissible Stable banner, themed popup dialog (with opt-in Nightly alerts in Settings), and one-click in-app Windows/Android downloads &amp; installation.
+            <strong>Fixed — Massive Mobile Data Usage Bug (Proxy Backpressure &amp; Early Abort):</strong> Rewrote the local streaming proxy with TCP backpressure flushing, 256 KB bounded Range chunks, and immediate upstream cancellation so skipping, pausing, or probing no longer downloads entire files in the background.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>New — Spotify-Style Audio Output Switcher &amp; Live Data Saver:</strong> Replaced the Now Playing speaker button with a live headphones/Bluetooth/speaker output switcher, added real Wi-Fi vs. Mobile Data detection, and surfaced the active OPUS/AAC stream codec and bitrate.
+            <strong>Fixed — Audio-Only Fallback &amp; Non-Draining Probes:</strong> Stopped fallback stream extraction from selecting 360p video streams over audio-only tracks and prevented reachability probes from draining full files when range headers are ignored.
           </p>
           <p style="margin-bottom: 8px;">
-            <strong>New — Modernized UI &amp; Loading Animations:</strong> Refreshed surfaces, smooth entrance animations, and modern skeleton loaders across Home, Discover, Library, and Search.
-          </p>
-          <p style="margin-bottom: 8px;">
-            <strong>Fixed — Playback &amp; Offline Downloads Restored:</strong> Upgraded primary extraction with the latest InnerTube client, NewPipeExtractor v0.27.1, fresh session validation, and client-matched proxy headers.
-          </p>
-          <p style="margin-bottom: 8px;">
-            <strong>Fixed — Track Auto-Advance &amp; Word-Synced Lyrics:</strong> Fixed songs stalling at the end instead of auto-advancing, and added KuGou KRC, NetEase YRC, Musixmatch RichSync, and duration-matched BetterLyrics word timing so held vocals sync cleanly instead of rushing ahead.
-          </p>
-          <p style="margin-bottom: 8px;">
-            <strong>Fixed — Discord RPC, Mobile Liked Music &amp; Home Feed:</strong> Fixed rapid track-switching RPC dropouts and added artist profile picture small badges, fixed mobile YouTube Liked Music stopping at ~15 tracks (full pagination + Shorts filter), and removed the legacy hardcoded "Similar To" fallback shelf.
+            <strong>Fixed — Android NewPipe Bitrate Math &amp; Auto Data Saver:</strong> Fixed kbps-vs-bps comparisons in NewPipe extraction and activated Data Saver across the Home feed, preloader, and player buffers whenever <em>Auto</em> quality detects Mobile Data.
           </p>
           <p style="margin-bottom: 0;">
             <strong>Builds:</strong> Updated Windows Installer/Portable and <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> Android APKs, released to both Nightly and Stable.
           </p>
+          <details style="margin-top: 14px;">
+            <summary style="cursor: pointer; color: #5cc8ff; font-weight: 600;">Earlier patch notes — December 12, 2026 (v0.6.1-nightly)</summary>
+            <ul style="margin: 10px 0 0 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-secondary);">
+              <li><strong>In-App Update Notifications &amp; Downloads:</strong> Added update checks against <code>finaudio.site/version.json</code>, dismissible Stable banner, themed popup dialog (with opt-in Nightly alerts), and in-app installer download/launch.</li>
+              <li><strong>Spotify-Style Audio Output Switcher &amp; Live Data Saver:</strong> Switched the Now Playing speaker button to a live headphones/Bluetooth/speaker switcher and surfaced Wi-Fi vs. Mobile Data status plus active OPUS/AAC codec &amp; bitrate.</li>
+              <li><strong>Playback, Lyrics, RPC &amp; Mobile Liked Music Fixes:</strong> Restored playback/downloads with NewPipeExtractor v0.27.1, fixed track auto-advance, added KRC/YRC/RichSync/BetterLyrics word-sync for held vocals, added Discord RPC artist PFP badges, modernized UI skeletons, and paginated mobile YouTube Liked Music with Shorts filtering.</li>
+            </ul>
+          </details>
           <details style="margin-top: 14px;">
             <summary style="cursor: pointer; color: #5cc8ff; font-weight: 600;">Earlier patch notes — December 11, 2026 (v0.6.0-nightly)</summary>
             <ul style="margin: 10px 0 0 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-secondary);">
@@ -323,9 +322,9 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Direct Downloads</span>
-        <h2 class="section-title">Get Nightly v0.6.1</h2>
+        <h2 class="section-title">Get Nightly v0.6.2</h2>
         <p class="section-desc">
-          Directly download the newest pre-release test builds below (Updated December 12, 2026).
+          Directly download the newest pre-release test builds below (Updated December 15, 2026).
         </p>
       </div>
 
@@ -341,7 +340,7 @@
               </div>
               <div class="platform-info">
                 <h3>Windows (Nightly)</h3>
-                <span>Windows 10 / 11 (64-bit) • Build Dec 12, 2026</span>
+                <span>Windows 10 / 11 (64-bit) • Build Dec 15, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">
@@ -363,7 +362,7 @@
               <span>✓ Architecture: x64 Intel / AMD</span>
               <span>✓ Real Google/YouTube Sign-In &amp; Full Library Sync</span>
               <span>✓ ~3–5 MB Resilient Pure Audio Downloads</span>
-              <span>✓ Channel: Nightly Testing (Build Dec 12, 2026)</span>
+              <span>✓ Channel: Nightly Testing (Build Dec 15, 2026)</span>
             </div>
           </div>
         </div>
@@ -379,7 +378,7 @@
               </div>
               <div class="platform-info">
                 <h3>Android (Nightly)</h3>
-                <span>Android 8.0+ (Oreo & above) • Build Dec 12, 2026</span>
+                <span>Android 8.0+ (Oreo & above) • Build Dec 15, 2026</span>
               </div>
             </div>
             <p class="download-card-desc">

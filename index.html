@@ -38,10 +38,10 @@
   <!-- Navbar -->
   <header class="navbar">
     <div class="container nav-container">
-      <div class="nav-brand easter-trigger" title="FinAudio v0.6.1">
+      <div class="nav-brand easter-trigger" title="FinAudio v0.6.2">
         <img src="assets/icon.png" alt="FinAudio Icon" class="brand-icon">
         <span class="brand-gradient">FinAudio</span>
-        <span class="nav-tag">v0.6.1</span>
+        <span class="nav-tag">v0.6.2</span>
       </div>
 
       <nav>
@@ -75,7 +75,7 @@
       <div class="hero-badge-wrap">
         <div class="hero-badge easter-trigger">
           <span class="pulse-dot"></span>
-          <span>FinAudio v0.6.1 Release is Live</span>
+          <span>FinAudio v0.6.2 Release is Live</span>
         </div>
       </div>
 
@@ -504,8 +504,8 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Patch Notes</span>
-        <h2 class="section-title">What's New in v0.6.1</h2>
-        <p class="section-desc">Updated December 12, 2026 — Windows and Android.</p>
+        <h2 class="section-title">What's New in v0.6.2</h2>
+        <p class="section-desc">Updated December 15, 2026 — Windows and Android.</p>
       </div>
 
       <div class="nightly-callout" style="margin-bottom: 16px;">
@@ -530,6 +530,8 @@
         <div class="nightly-callout-icon">🔧</div>
         <div class="nightly-callout-body">
           <h4>Improved &amp; Fixed</h4>
+          <p style="margin-bottom: 8px;"><strong>Drastically reduced mobile data usage:</strong> Fixed the local streaming proxy downloading entire songs in the background across skips and pauses by enforcing TCP backpressure, bounding chunks to 256 KB, and aborting upstream transfers immediately when playback stops or switches tracks.</p>
+          <p style="margin-bottom: 8px;"><strong>Audio-only fallback &amp; working Auto Data Saver:</strong> Fixed fallback extraction accidentally downloading full 360p video streams instead of audio-only tracks, fixed Android NewPipe bitrate unit/cap math, stopped reachability probes from draining whole files, and activated Data Saver in <em>Auto</em> mode on mobile data (halving buffer size, skipping background preloads, and loading lightweight feed thumbnails).</p>
           <p style="margin-bottom: 8px;"><strong>Playback &amp; offline downloads restored:</strong> Switched primary stream extraction to the latest InnerTube client + NewPipeExtractor v0.27.1 with fresh session validation and client-matched headers so songs play and download reliably again.</p>
           <p style="margin-bottom: 8px;"><strong>Track auto-advance fix:</strong> Fixed songs stalling at the end instead of advancing to the next track via just-in-time next-track preloading and an automatic end-of-track fallback.</p>
           <p style="margin-bottom: 8px;"><strong>Accurate word-synced lyrics &amp; held notes:</strong> Added KuGou KRC, NetEase YRC, Musixmatch RichSync, and duration-matched BetterLyrics word timing so held vocals sync cleanly instead of rushing ahead.</p>
@@ -567,7 +569,7 @@
   <section class="section download-section" id="downloads">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Get FinAudio v0.6.1</span>
+        <span class="section-tag">Get FinAudio v0.6.2</span>
         <h2 class="section-title">Download For Your Platform</h2>
         <p class="section-desc">
           Always 100% free and safe. Choose your operating system below to start listening.
@@ -595,11 +597,11 @@
           </div>
 
           <div class="download-actions-wrap">
-            <a href="downloads/FinAudio-Setup-v0.6.1.exe" download="FinAudio-Setup-v0.6.1.exe" class="btn-download-primary">
+            <a href="downloads/FinAudio-Setup-v0.6.2.exe" download="FinAudio-Setup-v0.6.2.exe" class="btn-download-primary">
               <span>Setup Installer (.exe)</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </a>
-            <a href="downloads/FinAudio-v0.6.1-Windows-Portable.zip" download="FinAudio-v0.6.1-Windows-Portable.zip" class="btn-download-sub">
+            <a href="downloads/FinAudio-v0.6.2-Windows-Portable.zip" download="FinAudio-v0.6.2-Windows-Portable.zip" class="btn-download-sub">
               <span>Portable Version (.zip)</span>
               <span style="font-size: 0.8rem; color: var(--text-muted);">No install</span>
             </a>
@@ -631,15 +633,15 @@
           </div>
 
           <div class="download-actions-wrap">
-            <a href="downloads/FinAudio-v0.6.1-arm64-v8a.apk" download="FinAudio-v0.6.1-arm64-v8a.apk" class="btn-download-primary">
+            <a href="downloads/FinAudio-v0.6.2-arm64-v8a.apk" download="FinAudio-v0.6.2-arm64-v8a.apk" class="btn-download-primary">
               <span>Download APK (arm64-v8a • Recommended)</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </a>
             <div class="download-sub-row">
-              <a href="downloads/FinAudio-v0.6.1-armeabi-v7a.apk" download="FinAudio-v0.6.1-armeabi-v7a.apk" class="btn-download-sub" title="For older 32-bit Android phones">
+              <a href="downloads/FinAudio-v0.6.2-armeabi-v7a.apk" download="FinAudio-v0.6.2-armeabi-v7a.apk" class="btn-download-sub" title="For older 32-bit Android phones">
                 <span>armeabi-v7a (32-bit)</span>
               </a>
-              <a href="downloads/FinAudio-v0.6.1-x86_64.apk" download="FinAudio-v0.6.1-x86_64.apk" class="btn-download-sub" title="For PC Emulators & ChromeOS">
+              <a href="downloads/FinAudio-v0.6.2-x86_64.apk" download="FinAudio-v0.6.2-x86_64.apk" class="btn-download-sub" title="For PC Emulators & ChromeOS">
                 <span>x86_64 (Emulators)</span>
               </a>
             </div>
