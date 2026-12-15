@@ -5,11 +5,11 @@
     "publishedAt": "2026-12-15T08:30:00Z",
     "releaseNotes": "Stopped excessive mobile data consumption with proxy backpressure & disconnect cancellation, strict audio-only stream fallback (no accidental video downloads), non-draining reachability probe, Android NewPipe bitrate unit/cap fixes, and active Auto-mode Data Saver across Home feed, buffers, and preloading.",
     "downloads": {
-      "windowsSetup": "https://finaudio.site/downloads/FinAudio-Setup-v0.6.2.exe",
-      "androidArm64": "https://finaudio.site/downloads/FinAudio-v0.6.2-arm64-v8a.apk",
-      "androidArm32": "https://finaudio.site/downloads/FinAudio-v0.6.2-armeabi-v7a.apk",
-      "androidX86_64": "https://finaudio.site/downloads/FinAudio-v0.6.2-x86_64.apk",
-      "androidUniversal": "https://finaudio.site/downloads/FinAudio-v0.6.2.apk"
+      "windowsSetup": "https://downloads.finaudio.site/downloads/FinAudio-Setup-v0.6.2.exe",
+      "androidArm64": "https://downloads.finaudio.site/downloads/FinAudio-v0.6.2-arm64-v8a.apk",
+      "androidArm32": "https://downloads.finaudio.site/downloads/FinAudio-v0.6.2-armeabi-v7a.apk",
+      "androidX86_64": "https://downloads.finaudio.site/downloads/FinAudio-v0.6.2-x86_64.apk",
+      "androidUniversal": "https://downloads.finaudio.site/downloads/FinAudio-v0.6.2.apk"
     },
     "webDownloadUrl": "https://finaudio.site/#downloads"
   },
@@ -19,11 +19,11 @@
     "publishedAt": "2026-12-15T08:30:00Z",
     "releaseNotes": "Dec 15 Nightly (v0.6.2): Mobile data burn fix — TCP backpressure & skip cancellation in local stream proxy, audio-only Stage C fallback, NewPipe kbps/cap fix, non-draining probes, and active Auto-mode Data Saver.",
     "downloads": {
-      "windowsSetup": "https://finaudio.site/downloads/nightly/FinAudio-Nightly-Setup.exe",
-      "androidArm64": "https://finaudio.site/downloads/nightly/FinAudio-Nightly-arm64-v8a.apk",
-      "androidArm32": "https://finaudio.site/downloads/nightly/FinAudio-Nightly-armeabi-v7a.apk",
-      "androidX86_64": "https://finaudio.site/downloads/nightly/FinAudio-Nightly-x86_64.apk",
-      "androidUniversal": "https://finaudio.site/downloads/nightly/FinAudio-Nightly-arm64-v8a.apk"
+      "windowsSetup": "https://downloads.finaudio.site/downloads/nightly/FinAudio-Nightly-Setup.exe",
+      "androidArm64": "https://downloads.finaudio.site/downloads/nightly/FinAudio-Nightly-arm64-v8a.apk",
+      "androidArm32": "https://downloads.finaudio.site/downloads/nightly/FinAudio-Nightly-armeabi-v7a.apk",
+      "androidX86_64": "https://downloads.finaudio.site/downloads/nightly/FinAudio-Nightly-x86_64.apk",
+      "androidUniversal": "https://downloads.finaudio.site/downloads/nightly/FinAudio-Nightly-arm64-v8a.apk"
     },
     "webDownloadUrl": "https://finaudio.site/nightly.html"
   }
